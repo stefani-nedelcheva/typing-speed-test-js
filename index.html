@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Typing Speed Test</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&family=IBM+Plex+Mono:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <p class="eyebrow">Vanilla JavaScript</p>
+        <h1>Typing Speed Test</h1>
+        <p class="intro">
+          Type the highlighted paragraph before the timer ends and track your words per minute, accuracy, and total
+          characters in real time.
+        </p>
+      </section>
+
+      <section class="panel">
+        <div class="stats">
+          <div class="stat">
+            <span class="stat__label">Time left</span>
+            <strong id="timeLeft" class="stat__value">60s</strong>
+          </div>
+          <div class="stat">
+            <span class="stat__label">WPM</span>
+            <strong id="wpm" class="stat__value">0</strong>
+          </div>
+          <div class="stat">
+            <span class="stat__label">Accuracy</span>
+            <strong id="accuracy" class="stat__value">100%</strong>
+          </div>
+          <div class="stat">
+            <span class="stat__label">Characters</span>
+            <strong id="characters" class="stat__value">0</strong>
+          </div>
+        </div>
+
+        <div id="quote" class="quote" aria-live="polite"></div>
+
+        <label class="input-wrap" for="typingInput">
+          <span class="input-wrap__label">Start typing here</span>
+          <span class="input-wrap__hint">The timer starts on your first keystroke. Focus on accuracy first, then speed.</span>
+          <textarea
+            id="typingInput"
+            rows="5"
+            placeholder="Your timer starts on the first keystroke..."
+            autocomplete="off"
+            autocorrect="off"
+            autocapitalize="off"
+            spellcheck="false"
+          ></textarea>
+        </label>
+
+        <div class="actions">
+          <button id="restartButton" type="button" class="button button--secondary">Load another text</button>
+          <button id="focusButton" type="button" class="button">Focus input</button>
+        </div>
+      </section>
+
+      <section id="summary" class="summary hidden" aria-live="polite">
+        <p class="eyebrow">Session complete</p>
+        <h2>Result summary</h2>
+        <p id="summaryText" class="summary__text"></p>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
