@@ -14,6 +14,6 @@ A polished vanilla JavaScript typing game with live progress feedback.
 
 Open `index.html` in the browser, or serve the folder with any static server.
 
-## Deploy
+## Demo
 
-Push the repository to GitHub and enable GitHub Pages from repository settings.
+https://stefani-nedelcheva.github.io/typing-speed-test-js/
